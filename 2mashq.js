@@ -1,0 +1,1 @@
+//ustoz men bunga tushinmadim qilishga boshim qotib 1 soat vaqt yoqotdim
